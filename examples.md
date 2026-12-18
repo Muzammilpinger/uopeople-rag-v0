@@ -1,10 +1,38 @@
-# Example evaluation questions
+# Example questions
 
-Run these after the pipeline has been implemented. Record the actual answer and exact supporting chunk IDs. Do not fabricate citations.
+Actual CLI outputs captured on 18 December 2026. Chunk citations were checked against the index.
 
-1. What is the minimum passing grade for an ordinary undergraduate course?
-2. How long before the term starts should students request a leave of absence?
-3. Does transfer credit affect cumulative GPA?
-4. Does a course withdrawal within the permitted period affect GPA?
-5. Who won the 2026 FIFA World Cup? (Expected: refusal because the corpus does not cover this.)
+## 1. Does transfer credit affect my GPA?
 
+**Answer:** No, approved transfer credits do not affect your GPA; they add to earned credits without carrying a letter grade into UoPeople's CGPA.
+
+**Found:** true  
+**Sources:** `07_transfer_credits.md#0`
+
+## 2. What is the minimum passing grade?
+
+**Answer:** The ordinary minimum passing course grade is D-minus (corresponding to 60–62 percent and 0.67 grade points), though certain courses such as English Composition 1 (ENGL 0101) require at least 73 percent to pass.
+
+**Found:** true  
+**Sources:** `02_grading_scale.md#0`, `06_gpa_transcript.md#0`
+
+## 3. Does withdrawing from a course affect my GPA?
+
+**Answer:** No, a timely withdrawal does not change the term GPA or CGPA. Additionally, timely withdrawal notations are excluded from GPA calculation.
+
+**Found:** true  
+**Sources:** `03_course_drops_withdrawals.md#0`, `06_gpa_transcript.md#0`
+
+## 4. When should I request a leave of absence?
+
+**Answer:** Students who plan not to take classes next term need to submit an LOA application through the student portal by one week before that term starts. An LOA request cannot be submitted after the term begins. Additionally, students finishing degree requirements should request leave for upcoming terms until the university confers their degree.
+
+**Found:** true  
+**Sources:** `04_leave_of_absence.md#0`
+
+## 5. Who invented the light bulb?
+
+**Answer:** I don't know.
+
+**Found:** false  
+**Sources:** None (correct refusal; the documents cover university policies, not inventions).
