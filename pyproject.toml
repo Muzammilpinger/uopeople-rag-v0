@@ -1,0 +1,13 @@
+[project]
+name = "uopeople-rag-v0"
+version = "0.1.0"
+description = "A from-scratch RAG learning project for university policy questions."
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy",
+    "sentence-transformers",
+    "pypdf",
+    "google-genai",
+    "pydantic",
+    "python-dotenv",
+]
