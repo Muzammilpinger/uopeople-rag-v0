@@ -1,0 +1,11 @@
+question,input_tokens,output_tokens,estimated_usd,seconds
+How long can instructors take to review an assessment?,1029,65,0.0004712,5.281
+What is the minimum ordinary undergraduate passing grade?,1045,61,0.000466,1.196
+When should a student file an academic policy waiver petition?,734,61,0.0003727,6.218
+When must an LOA request be submitted?,783,99,0.00048239999999999996,6.266
+What happens to my CGPA if I get a W?,912,62,0.00042859999999999996,4.81
+What grade is needed to pass ENGL 0101?,1050,73,0.0004975,5.276
+Can work with an ACE recommendation qualify for transfer?,717,50,0.0003401,1.509
+I think my marks are wrong. Who do I talk to before filing an appeal?,791,58,0.00038229999999999997,5.054
+If I stop taking every class mid-term does that count as approved leave?,799,60,0.0003897,4.052
+Can friends do my individual homework with me and submit it as mine?,976,106,0.0005578,3.915

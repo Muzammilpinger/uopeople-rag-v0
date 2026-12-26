@@ -1,40 +1,61 @@
-import json
-import subprocess
-import sys
-from pathlib import Path
+"""Dense baseline and independently implemented BM25 + rank fusion."""
+import math
+import re
+from collections import Counter
+from functools import lru_cache
 import numpy as np
-
-from sentence_transformers import SentenceTransformer
-
-# Build the index automatically on a fresh clone.
-if not all(Path(p).exists() for p in ("index/vectors.npy", "index/chunks.json")):
-    subprocess.run([sys.executable, "index.py"], check=True, stdout=sys.stderr)
-
-model = SentenceTransformer("all-MiniLM-L6-v2")
-
-vectors = np.load("index/vectors.npy")
-
-with open("index/chunks.json") as f:
-    records = json.load(f)
+from embeddings import encode
+from index import build
 
 
-def retrieve(question, k=5):
-    q = model.encode(
-        question,
-        normalize_embeddings=True
-    )
-
-    scores = vectors @ q
-    top = np.argsort(-scores)[:k]
-
-    return [
-        records[i] | {"score": float(scores[i])}
-        for i in top
-    ]
+def tokens(text):
+    return re.findall(r"[a-z0-9]+", text.lower())
 
 
-if __name__ == "__main__":
-    hits = retrieve("Does transfer credit affect my GPA?")
+class Retriever:
+    def __init__(self, include_pdf=True):
+        self.chunks, self.vectors = build(include_pdf)
+        self.terms = [Counter(tokens(c["text"])) for c in self.chunks]
+        self.lengths = np.array([sum(t.values()) for t in self.terms])
+        self.df = Counter(word for row in self.terms for word in row)
+        self.avg = max(1, self.lengths.mean())
 
-    for hit in hits:
-        print(hit["id"], round(hit["score"], 3))
+    def bm25(self, question):
+        n = len(self.chunks)
+        result = np.zeros(n)
+        for word in set(tokens(question)):
+            df = self.df[word]
+            if not df:
+                continue
+            idf = math.log(1 + (n - df + .5) / (df + .5))
+            freq = np.array([row[word] for row in self.terms])
+            result += idf * freq * 2.2 / (freq + 1.2 * (.25 + .75 * self.lengths / self.avg))
+        return result
+
+    def retrieve(self, question, k=5, method="hybrid"):
+        if k < 1:
+            raise ValueError("k must be positive")
+        dense = self.vectors @ encode([question])[0]
+        lexical = self.bm25(question)
+        order = np.argsort(-dense, kind="stable")
+        if method == "hybrid":
+            fused = np.zeros(len(dense))
+            for rank, i in enumerate(order, 1):
+                fused[i] += 1 / (60 + rank)
+            for rank, i in enumerate(np.argsort(-lexical, kind="stable"), 1):
+                if lexical[i] > 0:
+                    fused[i] += 1 / (60 + rank)
+            order = np.argsort(-fused, kind="stable")
+        elif method != "dense":
+            raise ValueError("Unknown retrieval method")
+        return [self.chunks[i] | {"score": float(dense[i]), "keyword_score": float(lexical[i])}
+                for i in order[:k]]
+
+
+@lru_cache(maxsize=2)
+def get_retriever(include_pdf=True):
+    return Retriever(include_pdf)
+
+
+def retrieve(question, k=5, method="hybrid"):
+    return get_retriever().retrieve(question, k, method)

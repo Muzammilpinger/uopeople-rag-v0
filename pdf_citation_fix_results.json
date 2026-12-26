@@ -1,0 +1,49 @@
+[
+  {
+    "group": "pdf",
+    "question": "Which UoPeople course does Sophia Introduction to Relational Databases transfer to?",
+    "expected_answer": "CS 2203 Databases 1, 3 credits, SOPH-0047",
+    "expected_chunks": [
+      "12_sophia_transfer_excerpt.pdf p1#0"
+    ],
+    "result": {
+      "answer": "Sophia Introduction to Relational Databases transfers to CS 2203 Databases 1.",
+      "sources": [
+        "12_sophia_transfer_excerpt.pdf p1#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "12_sophia_transfer_excerpt.pdf p1#0",
+        "text": "Introduction to Python Programming\nCS 1101 Programming Fundamentals / CS\n1102 Programming 1 SOPH-0058 3\nIntroduction to Relational Databases\nCS 2203 Databases 1 SOPH-0047 3\nIntroduction to Web Development\nCS 2205 Web Programming 1 SOPH-0043 3\nElectives\nCareer Readiness\nElective SOPH-0066 3\nElective SOPH-0031 3\nElective SOPH-0007 3\nHumanities SOPH-0065 3\nElective SOPH-0021 1\nFoundations of Statistics\nElective SOPH-0017 2\nHuman Biology Lab\nElective SOPH-0067 1\nCollege Readiness\nConflict Resolution\nCritical Thinking\nDeveloping Effective Teams"
+      }
+    ],
+    "input_tokens": 874,
+    "output_tokens": 61,
+    "estimated_usd": 0.0004147,
+    "seconds": 2.327
+  },
+  {
+    "group": "pdf",
+    "question": "What is the ACE ID of Introduction to Web Development?",
+    "expected_answer": "SOPH-0043",
+    "expected_chunks": [
+      "12_sophia_transfer_excerpt.pdf p1#0"
+    ],
+    "result": {
+      "answer": "I don't know.",
+      "sources": [],
+      "found": false
+    },
+    "api_called": true,
+    "citation_check": false,
+    "cited_evidence": [],
+    "input_tokens": 914,
+    "output_tokens": 27,
+    "estimated_usd": 0.0003417,
+    "seconds": 1.698
+  }
+]

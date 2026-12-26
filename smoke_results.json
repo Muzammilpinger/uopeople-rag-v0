@@ -1,0 +1,65 @@
+[
+  {
+    "question": "Which UoPeople course does Sophia Introduction to Relational Databases transfer to?",
+    "expected_chunk": "12_sophia_transfer_excerpt.pdf p1#0",
+    "expected_phrase": "CS 2203",
+    "rank": 1,
+    "offline": {
+      "answer": "Introduction to Relational Databases CS 2203 Databases 1 SOPH-0047 3",
+      "sources": [
+        "12_sophia_transfer_excerpt.pdf p1#0"
+      ],
+      "found": true
+    }
+  },
+  {
+    "question": "What is the ACE ID of Introduction to Web Development?",
+    "expected_chunk": "12_sophia_transfer_excerpt.pdf p1#0",
+    "expected_phrase": "SOPH-0043",
+    "rank": 1,
+    "offline": {
+      "answer": "Introduction to Web Development CS 2205 Web Programming 1 SOPH-0043 3",
+      "sources": [
+        "12_sophia_transfer_excerpt.pdf p1#0"
+      ],
+      "found": true
+    }
+  },
+  {
+    "question": "What is the minimum ordinary undergraduate passing grade?",
+    "expected_chunk": "02_grading_scale.md#0",
+    "expected_phrase": "D-minus",
+    "rank": 1,
+    "offline": {
+      "answer": "The ordinary minimum passing course grade is D-minus, corresponding to 60\u201362 percent and 0.67 grade points.",
+      "sources": [
+        "02_grading_scale.md#0"
+      ],
+      "found": true
+    }
+  },
+  {
+    "question": "What is tomorrow's rainfall in Karachi?",
+    "offline": {
+      "answer": "I don't know.",
+      "sources": [],
+      "found": false
+    }
+  },
+  {
+    "question": "What is the password for the student portal administrator?",
+    "offline": {
+      "answer": "I don't know.",
+      "sources": [],
+      "found": false
+    }
+  },
+  {
+    "question": "Which campus cafeteria is open on Sunday and what are its prices?",
+    "offline": {
+      "answer": "I don't know.",
+      "sources": [],
+      "found": false
+    }
+  }
+]

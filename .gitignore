@@ -8,3 +8,5 @@ __pycache__/
 index/*
 !index/.gitkeep
 .pytest_cache/
+
+.uv-cache/

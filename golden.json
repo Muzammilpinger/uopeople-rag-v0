@@ -1,0 +1,160 @@
+[
+  {
+    "question": "How long can instructors take to review an assessment?",
+    "answer": "Up to two weeks.",
+    "type": "direct",
+    "chunk_ids": [
+      "01_grading_policies.md#0"
+    ]
+  },
+  {
+    "question": "What is the minimum ordinary undergraduate passing grade?",
+    "answer": "D-minus, 60\u201362%.",
+    "type": "direct",
+    "chunk_ids": [
+      "02_grading_scale.md#0"
+    ]
+  },
+  {
+    "question": "When should a student file an academic policy waiver petition?",
+    "answer": "45 days before the affected term.",
+    "type": "direct",
+    "chunk_ids": [
+      "09_academic_waiver.md#0"
+    ]
+  },
+  {
+    "question": "When must an LOA request be submitted?",
+    "answer": "At least a week before the term starts.",
+    "type": "exact_term",
+    "chunk_ids": [
+      "04_leave_of_absence.md#0"
+    ]
+  },
+  {
+    "question": "What happens to my CGPA if I get a W?",
+    "answer": "A timely withdrawal does not affect GPA or CGPA.",
+    "type": "exact_term",
+    "chunk_ids": [
+      "03_course_drops_withdrawals.md#0"
+    ]
+  },
+  {
+    "question": "What grade is needed to pass ENGL 0101?",
+    "answer": "73 percent, with the catalog's division-specific exception.",
+    "type": "exact_term",
+    "chunk_ids": [
+      "06_gpa_transcript.md#0"
+    ]
+  },
+  {
+    "question": "Can work with an ACE recommendation qualify for transfer?",
+    "answer": "Yes, qualifying ACE records are considered.",
+    "type": "exact_term",
+    "chunk_ids": [
+      "07_transfer_credits.md#0"
+    ]
+  },
+  {
+    "question": "I think my marks are wrong. Who do I talk to before filing an appeal?",
+    "answer": "The course instructor first, then the Program Advisor for the appeal form.",
+    "type": "paraphrase",
+    "chunk_ids": [
+      "01_grading_policies.md#0"
+    ]
+  },
+  {
+    "question": "If I stop taking every class mid-term does that count as approved leave?",
+    "answer": "No, this counts as inactivity.",
+    "type": "paraphrase",
+    "chunk_ids": [
+      "04_leave_of_absence.md#0"
+    ]
+  },
+  {
+    "question": "Can friends do my individual homework with me and submit it as mine?",
+    "answer": "No; collaboration cannot replace individual work.",
+    "type": "paraphrase",
+    "chunk_ids": [
+      "05_academic_integrity.md#0"
+    ]
+  },
+  {
+    "question": "Will another school automatically recognize my UoPeople diploma?",
+    "answer": "No, the receiving institution determines acceptance.",
+    "type": "paraphrase",
+    "chunk_ids": [
+      "08_transferability.md#0"
+    ]
+  },
+  {
+    "question": "What if the rules printed in my academic handbook have changed since publication?",
+    "answer": "Check current official university information.",
+    "type": "paraphrase",
+    "chunk_ids": [
+      "10_catalog_notices.md#0"
+    ]
+  },
+  {
+    "question": "Are conduct violations forgotten when I start another class?",
+    "answer": "No, breaches accumulate across studies.",
+    "type": "paraphrase",
+    "chunk_ids": [
+      "11_disciplinary_process.md#0"
+    ]
+  },
+  {
+    "question": "What grade is a B-minus and what is the GPA needed to graduate?",
+    "answer": "B-minus is 80\u201382%, 2.67 grade points; graduation requires 2.00 cumulative and major-course GPA.",
+    "type": "multi_part",
+    "chunk_ids": [
+      "02_grading_scale.md#0",
+      "06_gpa_transcript.md#0"
+    ]
+  },
+  {
+    "question": "Is transfer evaluation free and who decides if my UoPeople credits transfer out?",
+    "answer": "Evaluation is free; the receiving institution decides outbound recognition.",
+    "type": "multi_part",
+    "chunk_ids": [
+      "07_transfer_credits.md#0",
+      "08_transferability.md#0"
+    ]
+  },
+  {
+    "question": "What is the earliest deadline to drop a class without a transcript entry, and when do I request next-term leave?",
+    "answer": "Drop in week one; request leave by a week before the next term.",
+    "type": "multi_part",
+    "chunk_ids": [
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#0"
+    ]
+  },
+  {
+    "question": "What evidence do I submit to seek an exception and who handles a grade appeal form?",
+    "answer": "Written explanation and relevant evidence through the advisor; the advisor provides the appeal form.",
+    "type": "multi_part",
+    "chunk_ids": [
+      "09_academic_waiver.md#0",
+      "01_grading_policies.md#0"
+    ]
+  },
+  {
+    "question": "What is tomorrow's rainfall in Karachi?",
+    "answer": "I don't know.",
+    "type": "must_refuse",
+    "chunk_ids": []
+  },
+  {
+    "question": "What is the password for the student portal administrator?",
+    "answer": "I don't know.",
+    "type": "must_refuse",
+    "chunk_ids": []
+  },
+  {
+    "question": "Which campus cafeteria is open on Sunday and what are its prices?",
+    "answer": "I don't know.",
+    "type": "must_refuse",
+    "chunk_ids": []
+  }
+]

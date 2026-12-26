@@ -1,0 +1,1310 @@
+[
+  {
+    "run": "v0 dense / original",
+    "question": "How long can instructors take to review an assessment?",
+    "expected": [
+      "01_grading_policies.md#0"
+    ],
+    "retrieved": [
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#0",
+      "02_grading_scale.md#0",
+      "01_grading_policies.md#1",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "What is the minimum ordinary undergraduate passing grade?",
+    "expected": [
+      "02_grading_scale.md#0"
+    ],
+    "retrieved": [
+      "02_grading_scale.md#0",
+      "06_gpa_transcript.md#0",
+      "02_grading_scale.md#1",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "When should a student file an academic policy waiver petition?",
+    "expected": [
+      "09_academic_waiver.md#0"
+    ],
+    "retrieved": [
+      "09_academic_waiver.md#0",
+      "09_academic_waiver.md#1",
+      "04_leave_of_absence.md#0",
+      "04_leave_of_absence.md#1",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "When must an LOA request be submitted?",
+    "expected": [
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "04_leave_of_absence.md#0",
+      "09_academic_waiver.md#0",
+      "09_academic_waiver.md#1",
+      "04_leave_of_absence.md#1",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "What happens to my CGPA if I get a W?",
+    "expected": [
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "retrieved": [
+      "07_transfer_credits.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "06_gpa_transcript.md#0",
+      "07_transfer_credits.md#1",
+      "09_academic_waiver.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 0.5,
+    "recall1": 0.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "What grade is needed to pass ENGL 0101?",
+    "expected": [
+      "06_gpa_transcript.md#0"
+    ],
+    "retrieved": [
+      "06_gpa_transcript.md#0",
+      "02_grading_scale.md#0",
+      "02_grading_scale.md#1",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "Can work with an ACE recommendation qualify for transfer?",
+    "expected": [
+      "07_transfer_credits.md#0"
+    ],
+    "retrieved": [
+      "08_transferability.md#0",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1",
+      "04_leave_of_absence.md#1",
+      "09_academic_waiver.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 0.5,
+    "recall1": 0.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "I think my marks are wrong. Who do I talk to before filing an appeal?",
+    "expected": [
+      "01_grading_policies.md#0"
+    ],
+    "retrieved": [
+      "01_grading_policies.md#0",
+      "02_grading_scale.md#1",
+      "03_course_drops_withdrawals.md#1",
+      "01_grading_policies.md#1",
+      "02_grading_scale.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "If I stop taking every class mid-term does that count as approved leave?",
+    "expected": [
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "04_leave_of_absence.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#1",
+      "09_academic_waiver.md#0",
+      "06_gpa_transcript.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "Can friends do my individual homework with me and submit it as mine?",
+    "expected": [
+      "05_academic_integrity.md#0"
+    ],
+    "retrieved": [
+      "05_academic_integrity.md#0",
+      "02_grading_scale.md#0",
+      "02_grading_scale.md#1",
+      "07_transfer_credits.md#1",
+      "08_transferability.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "Will another school automatically recognize my UoPeople diploma?",
+    "expected": [
+      "08_transferability.md#0"
+    ],
+    "retrieved": [
+      "08_transferability.md#0",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1",
+      "03_course_drops_withdrawals.md#0",
+      "09_academic_waiver.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "What if the rules printed in my academic handbook have changed since publication?",
+    "expected": [
+      "10_catalog_notices.md#0"
+    ],
+    "retrieved": [
+      "11_disciplinary_process.md#0",
+      "10_catalog_notices.md#0",
+      "05_academic_integrity.md#1",
+      "09_academic_waiver.md#1",
+      "01_grading_policies.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 0.5,
+    "recall1": 0.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "Are conduct violations forgotten when I start another class?",
+    "expected": [
+      "11_disciplinary_process.md#0"
+    ],
+    "retrieved": [
+      "11_disciplinary_process.md#0",
+      "01_grading_policies.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "05_academic_integrity.md#1",
+      "04_leave_of_absence.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "What grade is a B-minus and what is the GPA needed to graduate?",
+    "expected": [
+      "02_grading_scale.md#0",
+      "06_gpa_transcript.md#0"
+    ],
+    "retrieved": [
+      "06_gpa_transcript.md#0",
+      "02_grading_scale.md#0",
+      "02_grading_scale.md#1",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "Is transfer evaluation free and who decides if my UoPeople credits transfer out?",
+    "expected": [
+      "07_transfer_credits.md#0",
+      "08_transferability.md#0"
+    ],
+    "retrieved": [
+      "08_transferability.md#0",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1",
+      "03_course_drops_withdrawals.md#0",
+      "02_grading_scale.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "What is the earliest deadline to drop a class without a transcript entry, and when do I request next-term leave?",
+    "expected": [
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#0",
+      "09_academic_waiver.md#0",
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "v0 dense / original",
+    "question": "What evidence do I submit to seek an exception and who handles a grade appeal form?",
+    "expected": [
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#0"
+    ],
+    "retrieved": [
+      "01_grading_policies.md#0",
+      "02_grading_scale.md#1",
+      "09_academic_waiver.md#0",
+      "05_academic_integrity.md#1",
+      "11_disciplinary_process.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "How long can instructors take to review an assessment?",
+    "expected": [
+      "01_grading_policies.md#0"
+    ],
+    "retrieved": [
+      "09_academic_waiver.md#0",
+      "01_grading_policies.md#0",
+      "02_grading_scale.md#0",
+      "04_leave_of_absence.md#0",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 0.5,
+    "recall1": 0.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "What is the minimum ordinary undergraduate passing grade?",
+    "expected": [
+      "02_grading_scale.md#0"
+    ],
+    "retrieved": [
+      "02_grading_scale.md#0",
+      "07_transfer_credits.md#0",
+      "06_gpa_transcript.md#0",
+      "01_grading_policies.md#0",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "When should a student file an academic policy waiver petition?",
+    "expected": [
+      "09_academic_waiver.md#0"
+    ],
+    "retrieved": [
+      "09_academic_waiver.md#0",
+      "09_academic_waiver.md#1",
+      "04_leave_of_absence.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "11_disciplinary_process.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "When must an LOA request be submitted?",
+    "expected": [
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "04_leave_of_absence.md#0",
+      "09_academic_waiver.md#0",
+      "04_leave_of_absence.md#1",
+      "03_course_drops_withdrawals.md#0",
+      "01_grading_policies.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "What happens to my CGPA if I get a W?",
+    "expected": [
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "retrieved": [
+      "03_course_drops_withdrawals.md#0",
+      "07_transfer_credits.md#0",
+      "09_academic_waiver.md#0",
+      "06_gpa_transcript.md#0",
+      "01_grading_policies.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "What grade is needed to pass ENGL 0101?",
+    "expected": [
+      "06_gpa_transcript.md#0"
+    ],
+    "retrieved": [
+      "06_gpa_transcript.md#0",
+      "02_grading_scale.md#0",
+      "07_transfer_credits.md#0",
+      "01_grading_policies.md#0",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "Can work with an ACE recommendation qualify for transfer?",
+    "expected": [
+      "07_transfer_credits.md#0"
+    ],
+    "retrieved": [
+      "07_transfer_credits.md#0",
+      "08_transferability.md#0",
+      "05_academic_integrity.md#0",
+      "04_leave_of_absence.md#0",
+      "02_grading_scale.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "I think my marks are wrong. Who do I talk to before filing an appeal?",
+    "expected": [
+      "01_grading_policies.md#0"
+    ],
+    "retrieved": [
+      "01_grading_policies.md#0",
+      "03_course_drops_withdrawals.md#1",
+      "09_academic_waiver.md#0",
+      "07_transfer_credits.md#0",
+      "04_leave_of_absence.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "If I stop taking every class mid-term does that count as approved leave?",
+    "expected": [
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "04_leave_of_absence.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#1",
+      "09_academic_waiver.md#0",
+      "07_transfer_credits.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "Can friends do my individual homework with me and submit it as mine?",
+    "expected": [
+      "05_academic_integrity.md#0"
+    ],
+    "retrieved": [
+      "05_academic_integrity.md#0",
+      "02_grading_scale.md#0",
+      "09_academic_waiver.md#0",
+      "08_transferability.md#0",
+      "01_grading_policies.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "Will another school automatically recognize my UoPeople diploma?",
+    "expected": [
+      "08_transferability.md#0"
+    ],
+    "retrieved": [
+      "08_transferability.md#0",
+      "07_transfer_credits.md#1",
+      "09_academic_waiver.md#1",
+      "07_transfer_credits.md#0",
+      "10_catalog_notices.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "What if the rules printed in my academic handbook have changed since publication?",
+    "expected": [
+      "10_catalog_notices.md#0"
+    ],
+    "retrieved": [
+      "11_disciplinary_process.md#0",
+      "10_catalog_notices.md#0",
+      "01_grading_policies.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "05_academic_integrity.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 0.5,
+    "recall1": 0.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "Are conduct violations forgotten when I start another class?",
+    "expected": [
+      "11_disciplinary_process.md#0"
+    ],
+    "retrieved": [
+      "11_disciplinary_process.md#0",
+      "05_academic_integrity.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "05_academic_integrity.md#1",
+      "02_grading_scale.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "What grade is a B-minus and what is the GPA needed to graduate?",
+    "expected": [
+      "02_grading_scale.md#0",
+      "06_gpa_transcript.md#0"
+    ],
+    "retrieved": [
+      "02_grading_scale.md#0",
+      "06_gpa_transcript.md#0",
+      "07_transfer_credits.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "01_grading_policies.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "Is transfer evaluation free and who decides if my UoPeople credits transfer out?",
+    "expected": [
+      "07_transfer_credits.md#0",
+      "08_transferability.md#0"
+    ],
+    "retrieved": [
+      "07_transfer_credits.md#0",
+      "08_transferability.md#0",
+      "07_transfer_credits.md#1",
+      "03_course_drops_withdrawals.md#0",
+      "01_grading_policies.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "What is the earliest deadline to drop a class without a transcript entry, and when do I request next-term leave?",
+    "expected": [
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#0",
+      "09_academic_waiver.md#0",
+      "01_grading_policies.md#0",
+      "07_transfer_credits.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "v1 hybrid / original",
+    "question": "What evidence do I submit to seek an exception and who handles a grade appeal form?",
+    "expected": [
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#0"
+    ],
+    "retrieved": [
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#0",
+      "07_transfer_credits.md#0",
+      "05_academic_integrity.md#0",
+      "02_grading_scale.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "How long can instructors take to review an assessment?",
+    "expected": [
+      "01_grading_policies.md#0"
+    ],
+    "retrieved": [
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#0",
+      "02_grading_scale.md#0",
+      "01_grading_policies.md#1",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "What is the minimum ordinary undergraduate passing grade?",
+    "expected": [
+      "02_grading_scale.md#0"
+    ],
+    "retrieved": [
+      "02_grading_scale.md#0",
+      "06_gpa_transcript.md#0",
+      "02_grading_scale.md#1",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "When should a student file an academic policy waiver petition?",
+    "expected": [
+      "09_academic_waiver.md#0"
+    ],
+    "retrieved": [
+      "09_academic_waiver.md#0",
+      "09_academic_waiver.md#1",
+      "04_leave_of_absence.md#0",
+      "04_leave_of_absence.md#1",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "When must an LOA request be submitted?",
+    "expected": [
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "04_leave_of_absence.md#0",
+      "09_academic_waiver.md#0",
+      "09_academic_waiver.md#1",
+      "04_leave_of_absence.md#1",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "What happens to my CGPA if I get a W?",
+    "expected": [
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "retrieved": [
+      "07_transfer_credits.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "06_gpa_transcript.md#0",
+      "07_transfer_credits.md#1",
+      "09_academic_waiver.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 0.5,
+    "recall1": 0.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "What grade is needed to pass ENGL 0101?",
+    "expected": [
+      "06_gpa_transcript.md#0"
+    ],
+    "retrieved": [
+      "06_gpa_transcript.md#0",
+      "02_grading_scale.md#0",
+      "02_grading_scale.md#1",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "Can work with an ACE recommendation qualify for transfer?",
+    "expected": [
+      "07_transfer_credits.md#0"
+    ],
+    "retrieved": [
+      "08_transferability.md#0",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1",
+      "04_leave_of_absence.md#1",
+      "09_academic_waiver.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 0.5,
+    "recall1": 0.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "I think my marks are wrong. Who do I talk to before filing an appeal?",
+    "expected": [
+      "01_grading_policies.md#0"
+    ],
+    "retrieved": [
+      "01_grading_policies.md#0",
+      "02_grading_scale.md#1",
+      "03_course_drops_withdrawals.md#1",
+      "01_grading_policies.md#1",
+      "02_grading_scale.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "If I stop taking every class mid-term does that count as approved leave?",
+    "expected": [
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "04_leave_of_absence.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#1",
+      "09_academic_waiver.md#0",
+      "06_gpa_transcript.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "Can friends do my individual homework with me and submit it as mine?",
+    "expected": [
+      "05_academic_integrity.md#0"
+    ],
+    "retrieved": [
+      "05_academic_integrity.md#0",
+      "02_grading_scale.md#0",
+      "02_grading_scale.md#1",
+      "07_transfer_credits.md#1",
+      "08_transferability.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "Will another school automatically recognize my UoPeople diploma?",
+    "expected": [
+      "08_transferability.md#0"
+    ],
+    "retrieved": [
+      "08_transferability.md#0",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1",
+      "03_course_drops_withdrawals.md#0",
+      "09_academic_waiver.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "What if the rules printed in my academic handbook have changed since publication?",
+    "expected": [
+      "10_catalog_notices.md#0"
+    ],
+    "retrieved": [
+      "11_disciplinary_process.md#0",
+      "10_catalog_notices.md#0",
+      "05_academic_integrity.md#1",
+      "09_academic_waiver.md#1",
+      "01_grading_policies.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 0.5,
+    "recall1": 0.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "Are conduct violations forgotten when I start another class?",
+    "expected": [
+      "11_disciplinary_process.md#0"
+    ],
+    "retrieved": [
+      "11_disciplinary_process.md#0",
+      "01_grading_policies.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "05_academic_integrity.md#1",
+      "04_leave_of_absence.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "What grade is a B-minus and what is the GPA needed to graduate?",
+    "expected": [
+      "02_grading_scale.md#0",
+      "06_gpa_transcript.md#0"
+    ],
+    "retrieved": [
+      "06_gpa_transcript.md#0",
+      "02_grading_scale.md#0",
+      "02_grading_scale.md#1",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "Is transfer evaluation free and who decides if my UoPeople credits transfer out?",
+    "expected": [
+      "07_transfer_credits.md#0",
+      "08_transferability.md#0"
+    ],
+    "retrieved": [
+      "08_transferability.md#0",
+      "07_transfer_credits.md#0",
+      "07_transfer_credits.md#1",
+      "03_course_drops_withdrawals.md#0",
+      "02_grading_scale.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "What is the earliest deadline to drop a class without a transcript entry, and when do I request next-term leave?",
+    "expected": [
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#0",
+      "09_academic_waiver.md#0",
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "final dense / PDF",
+    "question": "What evidence do I submit to seek an exception and who handles a grade appeal form?",
+    "expected": [
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#0"
+    ],
+    "retrieved": [
+      "01_grading_policies.md#0",
+      "02_grading_scale.md#1",
+      "09_academic_waiver.md#0",
+      "05_academic_integrity.md#1",
+      "11_disciplinary_process.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "How long can instructors take to review an assessment?",
+    "expected": [
+      "01_grading_policies.md#0"
+    ],
+    "retrieved": [
+      "09_academic_waiver.md#0",
+      "01_grading_policies.md#0",
+      "02_grading_scale.md#0",
+      "04_leave_of_absence.md#0",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 0.5,
+    "recall1": 0.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "What is the minimum ordinary undergraduate passing grade?",
+    "expected": [
+      "02_grading_scale.md#0"
+    ],
+    "retrieved": [
+      "02_grading_scale.md#0",
+      "07_transfer_credits.md#0",
+      "06_gpa_transcript.md#0",
+      "01_grading_policies.md#0",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "When should a student file an academic policy waiver petition?",
+    "expected": [
+      "09_academic_waiver.md#0"
+    ],
+    "retrieved": [
+      "09_academic_waiver.md#0",
+      "09_academic_waiver.md#1",
+      "04_leave_of_absence.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "11_disciplinary_process.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "When must an LOA request be submitted?",
+    "expected": [
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "04_leave_of_absence.md#0",
+      "09_academic_waiver.md#0",
+      "04_leave_of_absence.md#1",
+      "03_course_drops_withdrawals.md#0",
+      "01_grading_policies.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "What happens to my CGPA if I get a W?",
+    "expected": [
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "retrieved": [
+      "03_course_drops_withdrawals.md#0",
+      "07_transfer_credits.md#0",
+      "09_academic_waiver.md#0",
+      "06_gpa_transcript.md#0",
+      "01_grading_policies.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "What grade is needed to pass ENGL 0101?",
+    "expected": [
+      "06_gpa_transcript.md#0"
+    ],
+    "retrieved": [
+      "06_gpa_transcript.md#0",
+      "02_grading_scale.md#0",
+      "07_transfer_credits.md#0",
+      "01_grading_policies.md#0",
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "Can work with an ACE recommendation qualify for transfer?",
+    "expected": [
+      "07_transfer_credits.md#0"
+    ],
+    "retrieved": [
+      "07_transfer_credits.md#0",
+      "08_transferability.md#0",
+      "05_academic_integrity.md#0",
+      "04_leave_of_absence.md#0",
+      "02_grading_scale.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "I think my marks are wrong. Who do I talk to before filing an appeal?",
+    "expected": [
+      "01_grading_policies.md#0"
+    ],
+    "retrieved": [
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#0",
+      "07_transfer_credits.md#0",
+      "03_course_drops_withdrawals.md#1",
+      "04_leave_of_absence.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "If I stop taking every class mid-term does that count as approved leave?",
+    "expected": [
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "04_leave_of_absence.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#1",
+      "09_academic_waiver.md#0",
+      "07_transfer_credits.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "Can friends do my individual homework with me and submit it as mine?",
+    "expected": [
+      "05_academic_integrity.md#0"
+    ],
+    "retrieved": [
+      "05_academic_integrity.md#0",
+      "02_grading_scale.md#0",
+      "09_academic_waiver.md#0",
+      "08_transferability.md#0",
+      "01_grading_policies.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "Will another school automatically recognize my UoPeople diploma?",
+    "expected": [
+      "08_transferability.md#0"
+    ],
+    "retrieved": [
+      "08_transferability.md#0",
+      "07_transfer_credits.md#1",
+      "09_academic_waiver.md#1",
+      "07_transfer_credits.md#0",
+      "10_catalog_notices.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "What if the rules printed in my academic handbook have changed since publication?",
+    "expected": [
+      "10_catalog_notices.md#0"
+    ],
+    "retrieved": [
+      "11_disciplinary_process.md#0",
+      "10_catalog_notices.md#0",
+      "01_grading_policies.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "05_academic_integrity.md#1"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 0.5,
+    "recall1": 0.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "Are conduct violations forgotten when I start another class?",
+    "expected": [
+      "11_disciplinary_process.md#0"
+    ],
+    "retrieved": [
+      "11_disciplinary_process.md#0",
+      "05_academic_integrity.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "05_academic_integrity.md#1",
+      "02_grading_scale.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 1.0
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "What grade is a B-minus and what is the GPA needed to graduate?",
+    "expected": [
+      "02_grading_scale.md#0",
+      "06_gpa_transcript.md#0"
+    ],
+    "retrieved": [
+      "02_grading_scale.md#0",
+      "06_gpa_transcript.md#0",
+      "07_transfer_credits.md#0",
+      "03_course_drops_withdrawals.md#0",
+      "01_grading_policies.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "Is transfer evaluation free and who decides if my UoPeople credits transfer out?",
+    "expected": [
+      "07_transfer_credits.md#0",
+      "08_transferability.md#0"
+    ],
+    "retrieved": [
+      "07_transfer_credits.md#0",
+      "08_transferability.md#0",
+      "07_transfer_credits.md#1",
+      "03_course_drops_withdrawals.md#0",
+      "01_grading_policies.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "What is the earliest deadline to drop a class without a transcript entry, and when do I request next-term leave?",
+    "expected": [
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#0"
+    ],
+    "retrieved": [
+      "03_course_drops_withdrawals.md#0",
+      "04_leave_of_absence.md#0",
+      "09_academic_waiver.md#0",
+      "01_grading_policies.md#0",
+      "07_transfer_credits.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  },
+  {
+    "run": "final hybrid / PDF",
+    "question": "What evidence do I submit to seek an exception and who handles a grade appeal form?",
+    "expected": [
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#0"
+    ],
+    "retrieved": [
+      "01_grading_policies.md#0",
+      "09_academic_waiver.md#0",
+      "07_transfer_credits.md#0",
+      "05_academic_integrity.md#0",
+      "02_grading_scale.md#0"
+    ],
+    "recall": 1.0,
+    "hit": true,
+    "strict": true,
+    "reciprocal_rank": 1.0,
+    "recall1": 0.5
+  }
+]

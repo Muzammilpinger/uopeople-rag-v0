@@ -1,23 +1,13 @@
-
-from load import load
+"""Stable, overlapping character chunks. Original v0 window retained."""
 
 
 def chunk(text, size=800, overlap=150):
-    assert 0 <= overlap < size
-
-    chunks = []
-    start = 0
-
-    while start < len(text):
-        chunks.append(text[start:start + size])
-        start += size - overlap
-
-    return [c.strip() for c in chunks if c.strip()]
+    if not 0 <= overlap < size:
+        raise ValueError("require 0 <= overlap < size")
+    return [text[i:i + size].strip() for i in range(0, len(text), size - overlap)
+            if text[i:i + size].strip()]
 
 
-if __name__ == "__main__":
-    docs = load("docs")
-
-    for doc in docs:
-        pieces = chunk(doc["text"])
-        print(doc["source"], len(pieces), "chunks")
+def records(documents):
+    return [{"id": f"{doc['source']}#{i}", "source": doc["source"], "text": part}
+            for doc in documents for i, part in enumerate(chunk(doc["text"]))]

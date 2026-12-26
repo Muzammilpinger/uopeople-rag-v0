@@ -36,3 +36,11 @@ Actual CLI outputs captured on 18 December 2026. Chunk citations were checked ag
 
 **Found:** false  
 **Sources:** None (correct refusal; the documents cover university policies, not inventions).
+
+## Project 2 offline verification
+
+Actual current output: see [smoke_results.json](smoke_results.json) for two PDF answers, one grading-policy answer, and three refusals. The earlier examples above describe the original v0 Gemini runs, not newly executed live API calls.
+
+## Project 2 live Gemini verification
+
+[Live-generation outputs and sources](live_results.json) record 10 policy questions, two PDF questions and three refusal cases. All returned the expected supported answer or refusal in the final recorded run.

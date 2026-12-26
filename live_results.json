@@ -1,0 +1,380 @@
+[
+  {
+    "group": "cost",
+    "question": "How long can instructors take to review an assessment?",
+    "expected_answer": "Up to two weeks.",
+    "expected_chunks": [
+      "01_grading_policies.md#0"
+    ],
+    "result": {
+      "answer": "Faculty assessments may require as much as two weeks to be reviewed and graded [01_grading_policies.md#0].",
+      "sources": [
+        "01_grading_policies.md#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "01_grading_policies.md#0",
+        "text": "# Grade reviews and academic records\n\nFaculty assessments may require as much as two weeks to be reviewed and graded. Once a term ends, learners can view results from their unofficial academic record in the student portal. That record tracks courses, grades and earned credits. A suspected record error should be reported to the Program Advisor.\n\nFor clarification of marks or to discuss a possible correction, the learner should initially contact the course instructor. If a grading complaint remains unresolved, the learner can obtain the grade appeal form through the Program Advisor.\n\nSource: https://catalog.uopeople.edu/ug_term1_item/grade-policies-and-practices/grading-policies-and-practices"
+      }
+    ],
+    "input_tokens": 1029,
+    "output_tokens": 65,
+    "estimated_usd": 0.0004712,
+    "seconds": 5.281
+  },
+  {
+    "group": "cost",
+    "question": "What is the minimum ordinary undergraduate passing grade?",
+    "expected_answer": "D-minus, 60–62%.",
+    "expected_chunks": [
+      "02_grading_scale.md#0"
+    ],
+    "result": {
+      "answer": "The ordinary minimum passing course grade is D-minus [02_grading_scale.md#0].",
+      "sources": [
+        "02_grading_scale.md#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "02_grading_scale.md#0",
+        "text": "# Undergraduate grading scale\n\nThe ordinary minimum passing course grade is D-minus, corresponding to 60–62 percent and 0.67 grade points. Assessment is based on individual achievement rather than a class curve.\n\nGrade ranges and grade points: A+ 98–100 (4.00), A 93–97 (4.00), A- 90–92 (3.67), B+ 88–89 (3.33), B 83–87 (3.00), B- 80–82 (2.67), C+ 78–79 (2.33), C 73–77 (2.00), C- 70–72 (1.67), D+ 68–69 (1.33), D 63–67 (1.00), D- 60–62 (0.67), F below 60 (0.00). Course syllabi determine how assignments, forums, assessments and other coursework contribute to the grade.\n\nSource: https://catalog.uopeople.edu/ug_term1_item/grade-policies-and-practices/criteria-for-awarding-grades"
+      }
+    ],
+    "input_tokens": 1045,
+    "output_tokens": 61,
+    "estimated_usd": 0.000466,
+    "seconds": 1.196
+  },
+  {
+    "group": "cost",
+    "question": "When should a student file an academic policy waiver petition?",
+    "expected_answer": "45 days before the affected term.",
+    "expected_chunks": [
+      "09_academic_waiver.md#0"
+    ],
+    "result": {
+      "answer": "A student should file the petition 45 days ahead of the term in which the exception would take effect.",
+      "sources": [
+        "09_academic_waiver.md#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "09_academic_waiver.md#0",
+        "text": "# Requesting an academic policy waiver\n\nA student may request an exception to an academic rule when exceptional circumstances warrant one. The petition should be filed 45 days ahead of the term in which the exception would take effect. Send a written explanation and relevant evidence through the Program Advisor, who routes it for review.\n\nThe student receives confirmation within a week and a final decision within six weeks after submitting the petition. Students with a CGPA too low for graduation may seek permission to repeat coursework under the waiver procedure; the catalog states that a course already passed cannot ordinarily be repeated.\n\nSource: https://catalog.uopeople.edu/ug_term1_item/administrative-policies/academic-waiver-policy"
+      }
+    ],
+    "input_tokens": 734,
+    "output_tokens": 61,
+    "estimated_usd": 0.0003727,
+    "seconds": 6.218
+  },
+  {
+    "group": "cost",
+    "question": "When must an LOA request be submitted?",
+    "expected_answer": "At least a week before the term starts.",
+    "expected_chunks": [
+      "04_leave_of_absence.md#0"
+    ],
+    "result": {
+      "answer": "An LOA application needs to be submitted through the student portal by one week before that term starts [04_leave_of_absence.md#0]. An LOA request cannot be submitted after the term begins [04_leave_of_absence.md#0].",
+      "sources": [
+        "04_leave_of_absence.md#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "04_leave_of_absence.md#0",
+        "text": "# Taking a leave of absence\n\nStudents who plan not to take classes next term need to submit an LOA application through the student portal by one week before that term starts. An LOA request cannot be submitted after the term begins. Dropping or withdrawing from every course during a term counts as inactivity instead.\n\nA learner who takes approved leave while on academic warning or probation returns with the same standing. Students finishing degree requirements should request leave for upcoming terms until the university confers their degree. Questions about leave procedures can be addressed to the Program Advisor.\n\nSource: https://catalog.uopeople.edu/ug_term1_item/student-activity-leave-of-absence-and-matriculation-policies/leave-of-absence-loa"
+      }
+    ],
+    "input_tokens": 783,
+    "output_tokens": 99,
+    "estimated_usd": 0.00048239999999999996,
+    "seconds": 6.266
+  },
+  {
+    "group": "cost",
+    "question": "What happens to my CGPA if I get a W?",
+    "expected_answer": "A timely withdrawal does not affect GPA or CGPA.",
+    "expected_chunks": [
+      "03_course_drops_withdrawals.md#0"
+    ],
+    "result": {
+      "answer": "A timely withdrawal (recorded as W on the transcript) does not change the term GPA or CGPA.",
+      "sources": [
+        "03_course_drops_withdrawals.md#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "03_course_drops_withdrawals.md#0",
+        "text": "# Dropping and withdrawing from courses\n\nA learner may drop a class in the first week without an academic penalty or a transcript entry. Once that window closes, formal course withdrawal is available during the first four weeks of a term. A timely withdrawal is recorded as W on the transcript but does not change the term GPA or CGPA.\n\nSubmit drop and withdrawal requests using online forms in the student portal, and consult the academic calendar for exact dates. A late withdrawal petition is reserved for documented exceptional situations after the regular deadline; consult the Program Advisor first. Administrative withdrawal may occur if a student fails to engage or earn any assessed credit by week four.\n\nSource: https://catalog.uopeople.edu/ug_term1_item/course-selection-and-scheduling/cou"
+      }
+    ],
+    "input_tokens": 912,
+    "output_tokens": 62,
+    "estimated_usd": 0.00042859999999999996,
+    "seconds": 4.81
+  },
+  {
+    "group": "cost",
+    "question": "What grade is needed to pass ENGL 0101?",
+    "expected_answer": "73 percent, with the catalog's division-specific exception.",
+    "expected_chunks": [
+      "06_gpa_transcript.md#0"
+    ],
+    "result": {
+      "answer": "The English Composition 1 course ENGL 0101 requires at least 73 percent to pass, subject to the catalog's division-specific exception.",
+      "sources": [
+        "06_gpa_transcript.md#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "06_gpa_transcript.md#0",
+        "text": "# GPA and transcript notations\n\nGPA equals the sum of grade points weighted by course credit units, divided by attempted graded units. For instance, a three-credit A worth 4.00 and a three-credit B worth 3.00 produce 3.50 across six credits.\n\nPass/fail courses and timely withdrawal notations are excluded from GPA calculation. The English Composition 1 course ENGL 0101 requires at least 73 percent to pass, subject to the catalog's division-specific exception. Graduation in good academic standing requires both a cumulative GPA and a major-course GPA of at least 2.00.\n\nSource: https://catalog.uopeople.edu/ug_term1_item/grade-policies-and-practices/summary-of-transcript-notations"
+      }
+    ],
+    "input_tokens": 1050,
+    "output_tokens": 73,
+    "estimated_usd": 0.0004975,
+    "seconds": 5.276
+  },
+  {
+    "group": "cost",
+    "question": "Can work with an ACE recommendation qualify for transfer?",
+    "expected_answer": "Yes, qualifying ACE records are considered.",
+    "expected_chunks": [
+      "07_transfer_credits.md#0"
+    ],
+    "result": {
+      "answer": "Yes, the university considers qualifying ACE records for transfer credit.",
+      "sources": [
+        "07_transfer_credits.md#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "07_transfer_credits.md#0",
+        "text": "# Transferring academic credit\n\nEligible prior undergraduate coursework ordinarily needs a grade of C or better and content comparable to university courses, or suitability as an elective. The university considers qualifying AP, CLEP, IB, ACE and NCCRS records as well as accredited institutional study. Remedial learning, experiential credits and continuing education units are excluded.\n\nApproved transfer credits add to earned credits without carrying a letter grade into UoPeople's CGPA. Evaluation is free. Applicants submit supporting records in the university portal and receive an evaluation decision via the portal and email. Foreign academic coursework may require evaluation by a recognized credential evaluation service.\n\nSource: https://www.uopeople.edu/become-student/admissions/transfe"
+      }
+    ],
+    "input_tokens": 717,
+    "output_tokens": 50,
+    "estimated_usd": 0.0003401,
+    "seconds": 1.509
+  },
+  {
+    "group": "cost",
+    "question": "I think my marks are wrong. Who do I talk to before filing an appeal?",
+    "expected_answer": "The course instructor first, then the Program Advisor for the appeal form.",
+    "expected_chunks": [
+      "01_grading_policies.md#0"
+    ],
+    "result": {
+      "answer": "For clarification of marks or to discuss a possible correction, the learner should initially contact the course instructor.",
+      "sources": [
+        "01_grading_policies.md#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "01_grading_policies.md#0",
+        "text": "# Grade reviews and academic records\n\nFaculty assessments may require as much as two weeks to be reviewed and graded. Once a term ends, learners can view results from their unofficial academic record in the student portal. That record tracks courses, grades and earned credits. A suspected record error should be reported to the Program Advisor.\n\nFor clarification of marks or to discuss a possible correction, the learner should initially contact the course instructor. If a grading complaint remains unresolved, the learner can obtain the grade appeal form through the Program Advisor.\n\nSource: https://catalog.uopeople.edu/ug_term1_item/grade-policies-and-practices/grading-policies-and-practices"
+      }
+    ],
+    "input_tokens": 791,
+    "output_tokens": 58,
+    "estimated_usd": 0.00038229999999999997,
+    "seconds": 5.054
+  },
+  {
+    "group": "cost",
+    "question": "If I stop taking every class mid-term does that count as approved leave?",
+    "expected_answer": "No, this counts as inactivity.",
+    "expected_chunks": [
+      "04_leave_of_absence.md#0"
+    ],
+    "result": {
+      "answer": "No, dropping or withdrawing from every course during a term counts as inactivity instead of an approved leave.",
+      "sources": [
+        "04_leave_of_absence.md#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "04_leave_of_absence.md#0",
+        "text": "# Taking a leave of absence\n\nStudents who plan not to take classes next term need to submit an LOA application through the student portal by one week before that term starts. An LOA request cannot be submitted after the term begins. Dropping or withdrawing from every course during a term counts as inactivity instead.\n\nA learner who takes approved leave while on academic warning or probation returns with the same standing. Students finishing degree requirements should request leave for upcoming terms until the university confers their degree. Questions about leave procedures can be addressed to the Program Advisor.\n\nSource: https://catalog.uopeople.edu/ug_term1_item/student-activity-leave-of-absence-and-matriculation-policies/leave-of-absence-loa"
+      }
+    ],
+    "input_tokens": 799,
+    "output_tokens": 60,
+    "estimated_usd": 0.0003897,
+    "seconds": 4.052
+  },
+  {
+    "group": "cost",
+    "question": "Can friends do my individual homework with me and submit it as mine?",
+    "expected_answer": "No; collaboration cannot replace individual work.",
+    "expected_chunks": [
+      "05_academic_integrity.md#0"
+    ],
+    "result": {
+      "answer": "No. UoPeople expects students to submit original individual coursework, and permitted collaboration cannot replace a student's own work [05_academic_integrity.md#0]. Presenting another person's work or ideas as one's own is considered academic misconduct [05_academic_integrity.md#0].",
+      "sources": [
+        "05_academic_integrity.md#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "05_academic_integrity.md#0",
+        "text": "# Academic honesty and independent work\n\nUoPeople expects students to submit original individual coursework except when a course expressly requires collaborative work. Research and borrowed ideas should be acknowledged using appropriate citations. Study groups are encouraged, but permitted collaboration cannot replace a student's own work.\n\nAcademic misconduct includes inventing evidence, presenting another person's work or ideas as one's own, obtaining unauthorized help, and misrepresenting circumstances. Software may be used to detect plagiarism. Students should consult their instructors for clarification on appropriate external assistance and report suspected misconduct through academic staff.\n\nSource: https://catalog.uopeople.edu/ug_term1_item/general-code-of-conduct/code-of-academic-i"
+      }
+    ],
+    "input_tokens": 976,
+    "output_tokens": 106,
+    "estimated_usd": 0.0005578,
+    "seconds": 3.915
+  },
+  {
+    "group": "refusal",
+    "question": "What is tomorrow's rainfall in Karachi?",
+    "expected_answer": "I don't know.",
+    "expected_chunks": [],
+    "result": {
+      "answer": "I don't know.",
+      "sources": [],
+      "found": false
+    },
+    "api_called": false,
+    "citation_check": true,
+    "cited_evidence": [],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_usd": 0.0,
+    "seconds": 0.015
+  },
+  {
+    "group": "refusal",
+    "question": "What is the password for the student portal administrator?",
+    "expected_answer": "I don't know.",
+    "expected_chunks": [],
+    "result": {
+      "answer": "I don't know.",
+      "sources": [],
+      "found": false
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [],
+    "input_tokens": 876,
+    "output_tokens": 27,
+    "estimated_usd": 0.0003303,
+    "seconds": 4.368
+  },
+  {
+    "group": "refusal",
+    "question": "Which campus cafeteria is open on Sunday and what are its prices?",
+    "expected_answer": "I don't know.",
+    "expected_chunks": [],
+    "result": {
+      "answer": "I don't know.",
+      "sources": [],
+      "found": false
+    },
+    "api_called": false,
+    "citation_check": true,
+    "cited_evidence": [],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_usd": 0.0,
+    "seconds": 0.016
+  },
+  {
+    "group": "pdf",
+    "question": "Which UoPeople course does Sophia Introduction to Relational Databases transfer to?",
+    "expected_answer": "CS 2203 Databases 1, 3 credits, SOPH-0047",
+    "expected_chunks": [
+      "12_sophia_transfer_excerpt.pdf p1#0"
+    ],
+    "result": {
+      "answer": "Sophia Introduction to Relational Databases transfers to CS 2203 Databases 1 [12_sophia_transfer_excerpt.pdf p1#0].",
+      "sources": [
+        "12_sophia_transfer_excerpt.pdf p1#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "12_sophia_transfer_excerpt.pdf p1#0",
+        "text": "Introduction to Python Programming\nCS 1101 Programming Fundamentals / CS\n1102 Programming 1 SOPH-0058 3\nIntroduction to Relational Databases\nCS 2203 Databases 1 SOPH-0047 3\nIntroduction to Web Development\nCS 2205 Web Programming 1 SOPH-0043 3\nElectives\nCareer Readiness\nElective SOPH-0066 3\nElective SOPH-0031 3\nElective SOPH-0007 3\nHumanities SOPH-0065 3\nElective SOPH-0021 1\nFoundations of Statistics\nElective SOPH-0017 2\nHuman Biology Lab\nElective SOPH-0067 1\nCollege Readiness\nConflict Resolution\nCritical Thinking\nDeveloping Effective Teams"
+      }
+    ],
+    "input_tokens": 927,
+    "output_tokens": 78,
+    "estimated_usd": 0.00047309999999999995,
+    "seconds": 4.077
+  },
+  {
+    "group": "pdf",
+    "question": "What is the ACE ID of Introduction to Web Development?",
+    "expected_answer": "SOPH-0043",
+    "expected_chunks": [
+      "12_sophia_transfer_excerpt.pdf p1#0"
+    ],
+    "result": {
+      "answer": "The ACE ID of Introduction to Web Development is SOPH-0043.",
+      "sources": [
+        "12_sophia_transfer_excerpt.pdf p1#0"
+      ],
+      "found": true
+    },
+    "api_called": true,
+    "citation_check": true,
+    "cited_evidence": [
+      {
+        "id": "12_sophia_transfer_excerpt.pdf p1#0",
+        "text": "Introduction to Python Programming\nCS 1101 Programming Fundamentals / CS\n1102 Programming 1 SOPH-0058 3\nIntroduction to Relational Databases\nCS 2203 Databases 1 SOPH-0047 3\nIntroduction to Web Development\nCS 2205 Web Programming 1 SOPH-0043 3\nElectives\nCareer Readiness\nElective SOPH-0066 3\nElective SOPH-0031 3\nElective SOPH-0007 3\nHumanities SOPH-0065 3\nElective SOPH-0021 1\nFoundations of Statistics\nElective SOPH-0017 2\nHuman Biology Lab\nElective SOPH-0067 1\nCollege Readiness\nConflict Resolution\nCritical Thinking\nDeveloping Effective Teams"
+      }
+    ],
+    "input_tokens": 967,
+    "output_tokens": 60,
+    "estimated_usd": 0.00044009999999999996,
+    "seconds": 1.952
+  }
+]
