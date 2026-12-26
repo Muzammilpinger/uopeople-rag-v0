@@ -4,7 +4,7 @@ An independent, from-scratch question-answering system for students navigating U
 
 **Live Gemini 3.5 Flash-Lite** · **20 golden questions** · **100% recall@5** on the 17 answerable questions.
 
-**Demo:** recording pending; see [DEMO.md](DEMO.md) for the live walkthrough. [Assignment 6 evaluation report](ASSIGNMENT_6.md).
+**Demo:** [Watch the live Gemini project walkthrough on Loom](https://www.loom.com/share/2ce41ebeec4d4e6fb87be6c205b89912) · [Demo commands](DEMO.md). [Assignment 6 evaluation report](ASSIGNMENT_6.md).
 
 ## Results
 
